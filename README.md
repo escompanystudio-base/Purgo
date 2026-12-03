@@ -5,6 +5,16 @@ One portable `.exe`, no installer, no runtime.
 
 *Windows 10/11 için Rust ile yazılmış hızlı ve hafif bir bellek optimize edici. Tek, taşınabilir bir `.exe`.*
 
+<p align="center">
+  <img src="docs/screenshots/demo.gif" width="380" alt="Purgo: memory, settings, exclusions, history and compact mode">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/memory.png" width="300" alt="Memory tab: physical and virtual memory usage and memory areas">
+  <img src="docs/screenshots/settings.png" width="300" alt="Settings tab: auto optimization, hotkey and tray icon colors">
+  <img src="docs/screenshots/compact.png" width="260" alt="Compact mode">
+</p>
+
 ## Features
 
 - **8 memory areas**: process working sets, system file cache, modified file cache (disk flush),
